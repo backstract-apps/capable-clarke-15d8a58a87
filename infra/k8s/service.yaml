@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: capable-clarke-15d8a58a87-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: capable-clarke-15d8a58a87
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
